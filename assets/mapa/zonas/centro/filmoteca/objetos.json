@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "filmoteca_edificio",
+   "asset_id": "filmoteca_edificio",
+   "pos_xz": [
+    166.0,
+    -190.16
+   ],
+   "snap_to_ground": false,
+   "is_building": true,
+   "collision_asset_id": "filmoteca_edificio_colision",
+   "collision_layer": 4
+  },
+  {
+   "id": "filmoteca_carteles",
+   "asset_id": "filmoteca_carteles_programacion",
+   "pos_xz": [
+    166.0,
+    -190.16
+   ],
+   "snap_to_ground": false,
+   "is_building": true
+  }
+ ]
+}
