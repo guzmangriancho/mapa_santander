@@ -1,0 +1,17 @@
+{
+  "id": "puertochico_delfines",
+  "name": "Túnel de Casimiro Sáinz–Los Delfines",
+  "origin": [367.809, -440.231],
+  "route": [["c_30_12", "0083"], ["c_30_12", "0019"], ["c_30_13", "0015"], ["c_30_14", "0022"], ["c_30_14", "0021"]],
+  "far_end_receivers": [["c_30_14", "0020"], ["c_30_14", "0065"]],
+  "osm_tunnel": 22934122,
+  "profile_status": "Estimated game geometry. Plan from OSM; tied to the existing game deck at both ends. Local smoothing of the north receiving ramp, verified against the in-game collision surface; not a surveyed profile or clearance.",
+  "profile": [[31,18.22], [37,18.7], [53,18.8], [76,18.17], [141,16.28], [255,15.7], [410,17.2], [588,19.1], [666,20.4], [711,21.55], [718,22.25], [725,23.05], [730,23.35], [734,23.49], [737,23.51], [738.7,23.5], [742,23.45], [746,23.34], [750,23.12], [753,22.86]],
+  "portals": [72.0, 721.0],
+  "road_half_width": 3.55,
+  "west_walk_m": 1.35,
+  "east_cycle_m": 1.75,
+  "vault_height_m": 5.65,
+  "straight_wall_m": 3.85,
+  "clearance_status": "Game dimensions only"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "parking_racing_prueba",
+  "name": "Explanada este del Racing, prueba local provisional",
+  "chunks": [
+    "c_30_15",
+    "c_31_15",
+    "c_30_14",
+    "c_31_14"
+  ],
+  "stall_depth_m": 5.0,
+  "stall_width_m": 2.5,
+  "aisle_width_m": 6.05,
+  "apron_fill": {
+    "asphalt_rgb": [
+      0.26,
+      0.27,
+      0.3
+    ],
+    "border_first": true,
+    "seed_world": [
+      778.0,
+      -1640.0
+    ],
+    "search_radius_m": 145.0,
+    "entry_ways": [
+      "4408840",
+      "35552576",
+      "4408841"
+    ]
+  },
+  "status": "Ampliación provisional calculada con la malla GTAR y las vías de servicio del modelo. No representa la disposición actual verificada del aparcamiento real.",
+  "aisle_half_gap_m": 2.0
+}
